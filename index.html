@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Configuracion para diseño para celulares-->
+    <!--Enlaces de fuentes y estilos para que mejore su apariencia-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> <!--Son cenexiones a apis-->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <title>Login Cajero</title>
+    <link rel="stylesheet" href="estilo.css" >
+</head>
+<body>
+    <!--Va todo lo que es visible en la pagina-->
+    <div class="container"> 
+        <h2>Cajero Automatico</h2>
+        <!--El campo de entrada del usuario-->
+        <input type="text" id="user" placeholder="usuario"> <br> <!--Da un espacio hacía abajo-->
+        <!--Campo de entrada para la contraseña-->
+        <input type="password" id="pin" placeholder="PIN"> <br> <!--El place holder es lo que se muestra en el cuadrito-->
+        <!--Los botones interactivos que van a funcionar con javascript-->
+        <button onclick="registrar()">Registrar</button>
+        <button onclick="login()">Ingresar</button>
+        <!--Mostrará un mensaje al usuario-->
+        <p id="message"></p>
+    </div> <!--Sirve como contenedor-->
+    
+</body>
+<script src="Login.js"></script> <!--Sirve para traer las funciones de java script-->
+  <footer>
+        <!--Pie de la página-->
+        <p> © 2024 Cajero Automático. Todos los derechos reservados. </p>
+    </footer>
+</html>
